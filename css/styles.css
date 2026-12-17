@@ -154,3 +154,25 @@ p { margin: 0; }
   .btn, .nav-cta { transition: none; }
   .btn:hover, .nav-cta:hover { transform: none; }
 }
+
+/* Páginas legales */
+.legal { max-width: 860px; }
+.legal h2 { font-size: clamp(24px, 2.4vw, 32px); margin: 48px 0 16px; }
+.legal h2:first-child { margin-top: 0; }
+.legal p, .legal li { font-size: 18px; line-height: 1.65; }
+.legal p + p { margin-top: 12px; }
+.legal ul { padding-left: 22px; margin: 12px 0; }
+.legal a { text-decoration: underline; text-underline-offset: 3px; }
+.legal-data { margin: 16px 0 0; border-top: 2px solid var(--tinta); }
+.legal-data div { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--tinta); }
+.legal-data dt { font-size: 14px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+.legal-data dd { margin: 0; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0; }
+.legal table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 16px; }
+.legal th, .legal td { text-align: left; padding: 12px; border-bottom: 1px solid var(--tinta); vertical-align: top; }
+.legal th { border-bottom-width: 2px; font-weight: 500; }
+.form .check { display: flex; gap: 12px; align-items: flex-start; }
+.form .check input { width: 24px; min-height: 24px; height: 24px; flex: none; padding: 0; margin-top: 2px; -webkit-appearance: checkbox; appearance: auto; accent-color: var(--tinta); }
+.form .check label { text-transform: none; letter-spacing: 0; font-size: 16px; font-weight: 400; margin: 0; }
+.form .check a { text-decoration: underline; }
+@media (max-width: 560px) { .legal-data div { grid-template-columns: 1fr; gap: 4px; } }
