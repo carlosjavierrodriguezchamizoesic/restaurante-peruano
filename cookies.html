@@ -9,9 +9,8 @@
 <meta name="description" content="Política de cookies de Ají amarillo.">
 <meta name="theme-color" content="#FFE000">
 <link rel="icon" href="img/sello.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/jost-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -27,9 +26,9 @@
 <h2>1. Qué son las cookies</h2>
 <p>Son pequeños archivos que un sitio web guarda en tu dispositivo para recordar información sobre tu visita, conforme al artículo 22.2 de la LSSI-CE.</p>
 <h2>2. Cookies que usa este sitio</h2>
-<p>Este sitio <strong>no instala cookies propias</strong> ni utiliza herramientas de analítica o publicidad. Por eso no te pedimos consentimiento mediante un banner.</p>
-<div class="table-wrap"><table><thead><tr><th scope="col">Servicio</th><th scope="col">Titular</th><th scope="col">Finalidad</th><th scope="col">Cookies</th></tr></thead><tbody><tr><td>Google Fonts</td><td>Google LLC</td><td>Mostrar las tipografías del sitio</td><td>No instala cookies; recibe tu dirección IP</td></tr></tbody></table></div>
-<p>Si en el futuro añadimos analítica, mapas, vídeos o un sistema de reservas externo, actualizaremos esta política y pediremos tu consentimiento antes de instalar cookies no necesarias.</p>
+<p>Este sitio no utiliza herramientas de analítica ni de publicidad. Solo guarda en tu navegador, mediante almacenamiento local, la elección que haces en el aviso de cookies.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Nombre</th><th scope="col">Tipo</th><th scope="col">Titular</th><th scope="col">Finalidad</th><th scope="col">Duración</th></tr></thead><tbody><tr><td>aa_consent</td><td>Necesaria (almacenamiento local)</td><td>Propia</td><td>Recordar tu elección sobre cookies</td><td>12 meses</td></tr></tbody></table></div>
+<p>Las categorías de analítica y marketing están desactivadas por defecto y, si en el futuro las usamos, no se activarán sin tu consentimiento. Rechazar es tan fácil como aceptar y puedes cambiar tu decisión cuando quieras en <a href="cookies.html" data-cookies>Configurar cookies</a>, también disponible al pie de cada página.</p>
 <h2>3. Cómo gestionar las cookies</h2>
 <p>Puedes ver y borrar las cookies desde la configuración de tu navegador:</p>
 <ul><li><a href="https://support.google.com/chrome/answer/95647" rel="noopener">Google Chrome</a></li><li><a href="https://support.mozilla.org/es/kb/Borrar%20cookies" rel="noopener">Mozilla Firefox</a></li><li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" rel="noopener">Safari</a></li><li><a href="https://support.microsoft.com/es-es/microsoft-edge" rel="noopener">Microsoft Edge</a></li></ul>
@@ -38,8 +37,9 @@
 </main>
 <footer class="footer bg-tinta"><div class="wrap">
 <a class="brand" href="index.html"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="4" fill="#17120F"/><rect x="8" y="8" width="104" height="104" rx="1" fill="none" stroke="#FFE000" stroke-width="1.5"/><circle cx="60" cy="40" r="15" fill="#FFE000"/><polygon points="30,92 30,82 40,82 40,72 50,72 50,62 70,62 70,72 80,72 80,82 90,82 90,92" fill="#FFE000"/></svg><div><span>Ají amarillo</span><small>Cocina nikkei</small></div></a>
-<nav aria-label="Legal"><span>© <span id="anio">2026</span> Ají amarillo</span><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav>
+<nav aria-label="Legal"><span>© <span id="anio">2026</span> Ají amarillo</span><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="cookies.html" class="cookie-link" data-cookies>Configurar cookies</a></nav>
 </div></footer>
 <script src="js/main.js"></script>
+<script src="js/cookies.js"></script>
 </body>
 </html>

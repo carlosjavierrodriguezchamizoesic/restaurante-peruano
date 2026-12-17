@@ -176,3 +176,22 @@ p { margin: 0; }
 .form .check label { text-transform: none; letter-spacing: 0; font-size: 16px; font-weight: 400; margin: 0; }
 .form .check a { text-decoration: underline; }
 @media (max-width: 560px) { .legal-data div { grid-template-columns: 1fr; gap: 4px; } }
+
+/* Banner de cookies */
+.ck { position: fixed; z-index: 200; left: 16px; right: 16px; bottom: 16px; max-width: 560px; max-height: calc(100vh - 32px); overflow-y: auto; background: var(--crema); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 2px; padding: 24px; box-shadow: 0 8px 32px rgba(23,18,15,.25); }
+.ck[hidden] { display: none; }
+.ck h2 { font-size: 26px; }
+.ck p { margin-top: 10px; font-size: 16px; line-height: 1.5; }
+.ck a { text-decoration: underline; }
+.ck-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.ck-b { flex: 1 1 140px; min-height: 48px; padding: 12px 18px; font: 500 15px/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; background: var(--tinta); color: var(--crema); border: 2px solid var(--tinta); border-radius: 2px; cursor: pointer; }
+.ck-b[hidden] { display: none; }
+.ck-link { flex-basis: 100%; background: transparent; color: var(--tinta); }
+.ck-cfg { margin-top: 16px; border-top: 2px solid var(--tinta); }
+.ck-cat { padding: 12px 0; border-bottom: 1px solid var(--tinta); }
+.ck-cat p { margin-top: 4px; font-size: 15px; color: var(--gris); }
+.ck-sw { display: flex; align-items: center; gap: 12px; font-weight: 500; cursor: pointer; }
+.ck-sw input { width: 22px; height: 22px; accent-color: var(--tinta); margin: 0; }
+.ck-sw em { font-style: normal; font-weight: 400; color: var(--gris); font-size: 14px; }
+.cookie-link { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.cookie-link:hover { text-decoration: underline; }
